@@ -1,0 +1,48 @@
+
+# STEP 1A: Customize dashboard appearance
+# Modern dark theme with navy backgrounds and teal accents.
+
+st.html("""
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+/* Background and body font */
+.stApp {
+    background-color: #101827;
+    color: #F8FAFC;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: #F8FAFC;
+}
+
+/* KPI cards */
+[data-testid="stMetric"] {
+    background-color: #1E293B;
+    padding: 20px;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+/* KPI values */
+[data-testid="stMetricValue"] {
+    color: #F8FAFC;
+    font-family: 'Manrope', sans-serif;
+}
+
+/* KPI labels */
+[data-testid="stMetricLabel"] {
+    color: #CBD5E1;
+}
+
+/* Header background */
+[data-testid="stHeader"] {
+    background-color: #101827;
+}
+</style>
+""")
