@@ -1,5 +1,7 @@
 metric,label,value
 kpi,First-attempt failure rate (%),17.5
+kpi,Repeat delivery attempts (March-April),1830.0
+kpi,"Estimated redelivery labor cost (USD, March-April)",37495.33
 ranking,Alexandria Eisenhower,7559.11
 ranking,Tysons Fairfax Center,7530.52
 ranking,Hyattsville PG Hub,6160.93
